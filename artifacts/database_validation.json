@@ -1,0 +1,11 @@
+{
+  "postgresql_verified": true,
+  "mode": "isolated local PostgreSQL on port 55439",
+  "raw_rows": 581012,
+  "cleaned_rows": 581012,
+  "features_rows": 581012,
+  "missing_features": 0,
+  "docker_runtime_verified": false,
+  "docker_limitation": "Current user has no permission to connect to Docker daemon",
+  "temporary_server_stopped_after_tests": true
+}

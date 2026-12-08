@@ -8,6 +8,7 @@ htmlcov/
 data/raw/**/*.gz
 data/processed/
 artifacts/*.joblib
-artifacts/*.csv
+artifacts/test_predictions.csv
 artifacts/*.joblib
 .codex-finalizer/
+*.log

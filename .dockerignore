@@ -3,3 +3,8 @@
 __pycache__
 .pytest_cache
 data/processed
+.env
+*.log
+.coverage
+artifacts/final_checkpoint.joblib
+artifacts/test_predictions.csv

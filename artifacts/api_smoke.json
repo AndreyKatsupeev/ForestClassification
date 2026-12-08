@@ -1,0 +1,22 @@
+{
+  "health": {
+    "status": "ok",
+    "model_loaded": true
+  },
+  "prediction": {
+    "cover_type": 5,
+    "cover_name": "Aspen",
+    "probabilities": {
+      "1": 0.0,
+      "2": 0.02,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.98,
+      "6": 0.0,
+      "7": 0.0
+    }
+  },
+  "http_requests": 20,
+  "http_latency_p95_ms": 54.48668199824169,
+  "note": "Sequential localhost HTTP smoke test; not a load test"
+}

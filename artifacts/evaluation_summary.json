@@ -1,0 +1,11 @@
+{
+  "baseline_test_macro_f1": 0.537336492140575,
+  "macro_f1_improvement": 0.40403615189551134,
+  "criteria": {
+    "macro_f1": true,
+    "balanced_accuracy": true,
+    "baseline_improvement": true,
+    "local_predict_p95": true
+  },
+  "http_smoke_p95_ms": 54.48668199824169
+}

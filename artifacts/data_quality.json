@@ -1,0 +1,32 @@
+{
+  "raw_rows": 581012,
+  "clean_rows": 581012,
+  "duplicates_removed": 0,
+  "conflicting_feature_vectors": 0,
+  "missing_values": 0,
+  "class_counts": {
+    "1": 211840,
+    "2": 283301,
+    "3": 35754,
+    "4": 2747,
+    "5": 9493,
+    "6": 17367,
+    "7": 20510
+  },
+  "train_rows": 464809,
+  "test_rows": 116203,
+  "seed": 42,
+  "source_sha256": "614360d0257557dd1792834a85a1cdebfadc3c4f30b011d56afee7ffb5b15771",
+  "iqr_outliers": {
+    "Elevation": 15569,
+    "Aspect": 0,
+    "Slope": 15316,
+    "Horizontal_Distance_To_Hydrology": 14557,
+    "Vertical_Distance_To_Hydrology": 31463,
+    "Horizontal_Distance_To_Roadways": 669,
+    "Hillshade_9am": 17433,
+    "Hillshade_Noon": 15672,
+    "Hillshade_3pm": 7832,
+    "Horizontal_Distance_To_Fire_Points": 31157
+  }
+}
