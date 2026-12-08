@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+.env
+*.egg-info/
+data/raw/**/*.gz
+data/processed/
+artifacts/*.joblib
+artifacts/*.csv
+artifacts/*.joblib
+.codex-finalizer/
