@@ -10,3 +10,6 @@ uvicorn>=0.34,<1
 pytest>=8,<10
 pytest-cov>=6,<8
 httpx>=0.28,<1
+redis>=6,<9
+confluent-kafka>=2.12,<3
+beautifulsoup4>=4.13,<5

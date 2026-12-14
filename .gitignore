@@ -12,3 +12,5 @@ artifacts/test_predictions.csv
 artifacts/*.joblib
 .codex-finalizer/
 *.log
+data/external/*.html
+.wheelhouse/

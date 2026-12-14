@@ -1,3 +1,13 @@
+x-runtime: &runtime
+  image: forest-classification:local
+  build: .
+  environment: &environment
+    DATABASE_URL: postgresql://${POSTGRES_USER:-forest}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-forest}
+    REDIS_URL: redis://redis:6379/0
+    KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+    MODEL_PATH: artifacts/model.joblib
+    OMP_NUM_THREADS: "2"
+  volumes: ["./data:/app/data", "./artifacts:/app/artifacts"]
 services:
   db:
     image: postgres:17
@@ -5,21 +15,84 @@ services:
       POSTGRES_DB: ${POSTGRES_DB:-forest}
       POSTGRES_USER: ${POSTGRES_USER:-forest}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
-    ports: ["127.0.0.1:5432:5432"]
+    ports: ["127.0.0.1:${POSTGRES_PORT:-5432}:5432"]
     volumes: ["postgres_data:/var/lib/postgresql/data"]
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
       interval: 5s
-      retries: 10
-  app:
-    build: .
+      retries: 20
+  redis:
+    image: redis:8.2
+    command: ["redis-server", "--appendonly", "yes"]
+    ports: ["127.0.0.1:${REDIS_PORT:-6379}:6379"]
+    volumes: ["redis_data:/data"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 20
+  kafka-volume-init:
+    image: apache/kafka:4.1.2
+    user: "0:0"
+    entrypoint: ["/bin/sh", "-c"]
+    command: ["chown 1000:1000 /tmp/kraft-combined-logs"]
+    volumes: ["kafka_data:/tmp/kraft-combined-logs"]
+  kafka:
+    depends_on:
+      kafka-volume-init: {condition: service_completed_successfully}
+    image: apache/kafka:4.1.2
+    hostname: kafka
+    ports: ["127.0.0.1:${KAFKA_PORT:-19092}:19092"]
     environment:
-      DATABASE_URL: postgresql://${POSTGRES_USER:-forest}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-forest}
-      MODEL_PATH: artifacts/model.joblib
-      OMP_NUM_THREADS: "2"
-    volumes: ["./data:/app/data", "./artifacts:/app/artifacts"]
-    ports: ["127.0.0.1:8000:8000"]
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: CONTROLLER://:9093,INTERNAL://:9092,EXTERNAL://:19092
+      KAFKA_ADVERTISED_LISTENERS: INTERNAL://kafka:9092,EXTERNAL://127.0.0.1:${KAFKA_PORT:-19092}
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,INTERNAL:PLAINTEXT,EXTERNAL:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: INTERNAL
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      CLUSTER_ID: 4L6g3nShT-eMCtK--X86sw
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 1000
+      KAFKA_LOG_DIRS: /tmp/kraft-combined-logs
+      KAFKA_HEAP_OPTS: -Xms256m -Xmx512m
+    volumes: ["kafka_data:/tmp/kraft-combined-logs"]
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list >/dev/null"]
+      interval: 10s
+      timeout: 10s
+      retries: 20
+  kafka-init:
+    image: apache/kafka:4.1.2
+    depends_on:
+      kafka: {condition: service_healthy}
+    entrypoint: ["/opt/kafka/bin/kafka-topics.sh"]
+    command: ["--bootstrap-server", "kafka:9092", "--create", "--if-not-exists", "--topic", "forest.features.v1", "--partitions", "3", "--replication-factor", "1"]
+  app:
+    <<: *runtime
+    ports: ["127.0.0.1:${API_PORT:-8000}:8000"]
     depends_on:
       db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+  consumer:
+    <<: *runtime
+    command: ["python", "-m", "src.streaming", "consume"]
+    restart: on-failure
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+      kafka-init: {condition: service_completed_successfully}
+  pipeline:
+    <<: *runtime
+    profiles: ["tools"]
+    entrypoint: ["python"]
+    command: ["-m", "src.feature_store", "migrate"]
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
 volumes:
   postgres_data:
+  redis_data:
+  kafka_data:

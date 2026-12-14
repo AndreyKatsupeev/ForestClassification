@@ -1,9 +1,11 @@
-# Python 3.14, Linux: проверенные прямые и транзитивные зависимости
+# Python 3.14; полный набор зависимостей для воспроизводимой установки
 annotated-doc==0.0.4
 annotated-types==0.8.0
 anyio==4.16.0
+beautifulsoup4==4.15.0
 certifi==2026.4.22
 click==8.4.1
+confluent-kafka==2.16.2
 contourpy==1.4.0
 coverage==7.18.0
 cycler==0.12.1
@@ -33,9 +35,11 @@ pyparsing==3.3.3
 pytest==9.1.1
 pytest-cov==7.1.0
 python-dateutil==2.9.0
+redis==8.2.1
 scikit-learn==1.9.0
 scipy==1.17.0
 six==1.17.0
+soupsieve==4.1.5
 starlette==1.10.0
 threadpoolctl==3.6.0
 typing-extensions==4.16.0
