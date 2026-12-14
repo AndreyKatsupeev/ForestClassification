@@ -1,0 +1,160 @@
+{
+  "checked_at": "2026-12-14T17:49:44.358456+00:00",
+  "status": "passed",
+  "unit_and_integration_tests": 18,
+  "postgres_rows": {
+    "raw": 581012,
+    "cleaned": 581012,
+    "features": 581012
+  },
+  "history_rows": 1000,
+  "inbox_unique_events": 1000,
+  "typed_sql_features": [
+    "elevation_m",
+    "slope_deg",
+    "aspect_deg",
+    "water_distance_m",
+    "road_distance_m"
+  ],
+  "redis_keys": 1000,
+  "kafka_partitions": 3,
+  "kafka_end_offsets": [
+    692,
+    711,
+    697
+  ],
+  "consumer_committed_offsets": [
+    692,
+    711,
+    697
+  ],
+  "http_health": {
+    "status": "ok",
+    "model_loaded": true
+  },
+  "http_stored_prediction": {
+    "cover_type": 5,
+    "cover_name": "Aspen",
+    "probabilities": {
+      "1": 0.0,
+      "2": 0.02,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.98,
+      "6": 0.0,
+      "7": 0.0
+    },
+    "record_id": 0,
+    "feature_version": "v1",
+    "available_at": "2026-12-14T17:38:54.369860Z"
+  },
+  "containers": [
+    {
+      "Command": "\"python -m src.strea\u2026\"",
+      "CreatedAt": "2026-12-14 20:47:13 +0300 MSK",
+      "HealthStatus": "none",
+      "ID": "c4fc84368fd4",
+      "Image": "forest-classification:local",
+      "Labels": "com.docker.compose.config-hash=b27b53c4c42dca5024a54363256e83b7a87cf0ce444ec790bb3de2a873887fd7,com.docker.compose.container-number=1,com.docker.compose.depends_on=db:service_healthy:false,kafka-init:service_completed_successfully:false,redis:service_healthy:false,com.docker.compose.image=sha256:a4ee7c26ff29abbfdf04c37bcd9080a835c97b2962921bb20431f1701ad055a4,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/home/andrey/PycharmProjects/AI_Study/ForestClassification/compose.yaml,com.docker.compose.project.working_dir=/home/andrey/PycharmProjects/AI_Study/ForestClassification,com.docker.compose.project=forest-verification,com.docker.compose.replace=consumer-1,com.docker.compose.service=consumer,com.docker.compose.version=5.8.0",
+      "LocalVolumes": "0",
+      "Mounts": "/home/andrey/P\u2026,/home/andrey/P\u2026",
+      "Names": "forest-verification-consumer-1",
+      "Networks": "forest-verification_default",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "",
+      "RunningFor": "2 minutes ago",
+      "Size": "844kB (virtual 852MB)",
+      "State": "running",
+      "Status": "Up 2 minutes"
+    },
+    {
+      "Command": "\"uvicorn api.main:ap\u2026\"",
+      "CreatedAt": "2026-12-14 20:47:13 +0300 MSK",
+      "HealthStatus": "none",
+      "ID": "7b64f2be0ce8",
+      "Image": "forest-classification:local",
+      "Labels": "com.docker.compose.config-hash=2d327301bcca202769c6691155d3b675e597aa0381c703d9b2d1b7a7dc1d7fb2,com.docker.compose.container-number=1,com.docker.compose.depends_on=db:service_healthy:false,redis:service_healthy:false,com.docker.compose.image=sha256:a4ee7c26ff29abbfdf04c37bcd9080a835c97b2962921bb20431f1701ad055a4,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/home/andrey/PycharmProjects/AI_Study/ForestClassification/compose.yaml,com.docker.compose.project.working_dir=/home/andrey/PycharmProjects/AI_Study/ForestClassification,com.docker.compose.project=forest-verification,com.docker.compose.replace=app-1,com.docker.compose.service=app,com.docker.compose.version=5.8.0",
+      "LocalVolumes": "0",
+      "Mounts": "/home/andrey/P\u2026,/home/andrey/P\u2026",
+      "Names": "forest-verification-app-1",
+      "Networks": "forest-verification_default",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "127.0.0.1:58000->8000/tcp",
+      "RunningFor": "2 minutes ago",
+      "Size": "1.58MB (virtual 852MB)",
+      "State": "running",
+      "Status": "Up 2 minutes"
+    },
+    {
+      "Command": "\"/__cacert_entrypoin\u2026\"",
+      "CreatedAt": "2026-12-14 20:42:25 +0300 MSK",
+      "HealthStatus": "healthy",
+      "ID": "50afd0b28e82",
+      "Image": "apache/kafka:4.1.2",
+      "Labels": "com.docker.compose.config-hash=353de168e3d18c53b3d4da8b898526572d2e73b5310d534213d66b14cfaf3932,com.docker.compose.container-number=1,com.docker.compose.depends_on=kafka-volume-init:service_completed_successfully:false,com.docker.compose.image=sha256:d50ab7b5df612b3c303f9d8afe8fee59626a5de798addfd626fe1924e3205965,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/home/andrey/PycharmProjects/AI_Study/ForestClassification/compose.yaml,com.docker.compose.project.working_dir=/home/andrey/PycharmProjects/AI_Study/ForestClassification,com.docker.compose.project=forest-verification,com.docker.compose.replace=kafka-1,com.docker.compose.service=kafka,com.docker.compose.version=5.8.0,maintainer=Apache Kafka,org.label-schema.build-date=2026-02-25,org.label-schema.description=Apache Kafka,org.label-schema.name=kafka,org.label-schema.vcs-url=https://github.com/apache/kafka",
+      "LocalVolumes": "4",
+      "Mounts": "forest-verific\u2026,42766c048066ef\u2026,6209956e35a9b6\u2026,d157adf4d6c59e\u2026",
+      "Names": "forest-verification-kafka-1",
+      "Networks": "forest-verification_default",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "9092/tcp, 127.0.0.1:59092->19092/tcp",
+      "RunningFor": "7 minutes ago",
+      "Size": "401kB (virtual 438MB)",
+      "State": "running",
+      "Status": "Up 7 minutes (healthy)"
+    },
+    {
+      "Command": "\"docker-entrypoint.s\u2026\"",
+      "CreatedAt": "2026-12-14 20:38:02 +0300 MSK",
+      "HealthStatus": "healthy",
+      "ID": "39f1c226e94a",
+      "Image": "postgres:17",
+      "Labels": "com.docker.compose.config-hash=1a9fab4ff72e85462cd8e687e2d341f979ff2b258c0a017088c147576e85b1f6,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:e711be2c7ff64c9eb8883fc87571621be6caa2f943d825a49e5d20ac5b0221d7,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/home/andrey/PycharmProjects/AI_Study/ForestClassification/compose.yaml,com.docker.compose.project.working_dir=/home/andrey/PycharmProjects/AI_Study/ForestClassification,com.docker.compose.project=forest-verification,com.docker.compose.service=db,com.docker.compose.version=5.8.0",
+      "LocalVolumes": "1",
+      "Mounts": "forest-verific\u2026",
+      "Names": "forest-verification-db-1",
+      "Networks": "forest-verification_default",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "127.0.0.1:55432->5432/tcp",
+      "RunningFor": "11 minutes ago",
+      "Size": "4.1kB (virtual 491MB)",
+      "State": "running",
+      "Status": "Up 11 minutes (healthy)"
+    },
+    {
+      "Command": "\"docker-entrypoint.s\u2026\"",
+      "CreatedAt": "2026-12-14 20:38:02 +0300 MSK",
+      "HealthStatus": "healthy",
+      "ID": "503c44f9d31b",
+      "Image": "redis:8.2",
+      "Labels": "com.docker.compose.config-hash=3eff5776d31eb3f7c9b041a34d9bcaf3690722de46f2f894813fbfcc0b6fbc51,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:89e28247467b79f2ccfd17927970b384dd86ea6e56743cab16515dac41521300,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=/home/andrey/PycharmProjects/AI_Study/ForestClassification/compose.yaml,com.docker.compose.project.working_dir=/home/andrey/PycharmProjects/AI_Study/ForestClassification,com.docker.compose.project=forest-verification,com.docker.compose.service=redis,com.docker.compose.version=5.8.0",
+      "LocalVolumes": "1",
+      "Mounts": "forest-verific\u2026",
+      "Names": "forest-verification-redis-1",
+      "Networks": "forest-verification_default",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "127.0.0.1:56379->6379/tcp",
+      "RunningFor": "11 minutes ago",
+      "Size": "0B (virtual 147MB)",
+      "State": "running",
+      "Status": "Up 11 minutes (healthy)"
+    }
+  ],
+  "image_id": "sha256:db7b7234b9a225609b3f4439d621ee6274226f64b51c5ad94fae00769c68d687",
+  "coverage_percent": 84.27184466019418
+}

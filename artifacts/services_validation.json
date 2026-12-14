@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-12-14T17:46:19.133465+00:00",
+  "history_rows_before": 1000,
+  "typed_sql_features": 5,
+  "redis_rejects_stale": true,
+  "point_in_time_filter": true,
+  "scraped_areas": 4,
+  "redis_failure_does_not_commit_offset": true,
+  "consumers": [
+    {
+      "messages": 74,
+      "partitions": {
+        "1": 74
+      }
+    },
+    {
+      "messages": 126,
+      "partitions": {
+        "2": 42,
+        "0": 84
+      }
+    }
+  ],
+  "unique_events": 100,
+  "duplicates_are_idempotent": true,
+  "stored_prediction_matches_direct": true,
+  "prediction": {
+    "cover_type": 5,
+    "cover_name": "Aspen",
+    "probabilities": {
+      "1": 0.0,
+      "2": 0.02,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.98,
+      "6": 0.0,
+      "7": 0.0
+    },
+    "record_id": 0,
+    "feature_version": "v1",
+    "available_at": "2026-12-14T17:38:54.369860Z"
+  },
+  "status": "passed"
+}

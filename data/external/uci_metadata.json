@@ -1,0 +1,11 @@
+{
+  "source_url": "https://archive.ics.uci.edu/dataset/31/covertype",
+  "fetched_at": "2026-12-14T17:38:53.915935+00:00",
+  "sha256": "1946b2717ae806cd5d97ebeb06405b3fe672a062b82d2aa6f851d767d464d360",
+  "areas": {
+    "2": "Neota",
+    "1": "Rawah",
+    "3": "Comanche Peak",
+    "4": "Cache la Poudre"
+  }
+}
