@@ -3,7 +3,7 @@
 | Пункт | Реализация / свидетельство |
 |---|---|
 | 1.1 Требования | docs/project_plan.md: пользователи, метрики, ограничения |
-| 1.2 Архитектура | docs/architecture.md, docs/architecture.png |
+| 1.2 Архитектура | docs/architecture.md; IDEF0 A-0, декомпозиция A0, DFD в docs/figures и приложении Б |
 | 1.3 Гипотезы и A/B | src/train.py, metrics.json, план пилота |
 | 2.1 Сбор, EDA, очистка | src/prepare.py, notebooks, artifacts/data_quality.json |
 | 2.2 PostgreSQL слои | src/db.py, sql/schema.sql, sql/validation.sql, database_validation.json |
@@ -20,7 +20,6 @@
 ## Что ещё необходимо перед сдачей
 
 - Согласовать оригинальную тему с наставником.
-- Свести дополнение о Kafka и Feature Store с основным отчётом и презентацией.
 - Опубликовать локальный репозиторий в выбранном GitHub-аккаунте.
 - Просмотреть отчёт и презентацию, отрепетировать защиту до 7 минут.
 

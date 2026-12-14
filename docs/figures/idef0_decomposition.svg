@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="740" viewBox="0 0 1400 740"><rect width="100%" height="100%" fill="white"/>
+<polyline points="190,50 190,80 1190,80" stroke="black" stroke-width="2" fill="none"/>
+<polyline points="1000,50 1000,120 280,120" stroke="black" stroke-width="2" fill="none"/>
+<polyline points="1000,120 1300,120" stroke="black" stroke-width="2" fill="none"/>
+<polyline points="190,80 190,300" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="190,300 185.0,288.0 195.0,288.0" fill="black"/>
+<polyline points="870,80 870,300" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="870,300 865.0,288.0 875.0,288.0" fill="black"/>
+<polyline points="1190,80 1190,300" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1190,300 1185.0,288.0 1195.0,288.0" fill="black"/>
+<polyline points="280,120 280,300" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="280,300 275.0,288.0 285.0,288.0" fill="black"/>
+<polyline points="580,120 580,300" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="580,300 575.0,288.0 585.0,288.0" fill="black"/>
+<polyline points="970,120 970,300" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="970,300 965.0,288.0 975.0,288.0" fill="black"/>
+<polyline points="1300,120 1300,300" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1300,300 1295.0,288.0 1305.0,288.0" fill="black"/>
+<polyline points="10,350 130,350" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="130,350 118.0,355.0 118.0,345.0" fill="black"/>
+<polyline points="350,350 470,350" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="470,350 458.0,355.0 458.0,345.0" fill="black"/>
+<polyline points="350,390 390,390 390,480 790,480 790,390 810,390" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="810,390 798.0,395.0 798.0,385.0" fill="black"/>
+<polyline points="690,350 720,350 720,210 1260,210 1260,300" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1260,300 1255.0,288.0 1265.0,288.0" fill="black"/>
+<polyline points="720,210 720,170 1390,170" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1390,170 1378.0,175.0 1378.0,165.0" fill="black"/>
+<polyline points="1030,390 1060,390 1060,170 1390,170" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1390,170 1378.0,175.0 1378.0,165.0" fill="black"/>
+<polyline points="1030,350 1150,350" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1150,350 1138.0,355.0 1138.0,345.0" fill="black"/>
+<polyline points="10,620 1120,620 1120,390 1150,390" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1150,390 1138.0,395.0 1138.0,385.0" fill="black"/>
+<polyline points="1370,350 1395,350" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1395,350 1383.0,355.0 1383.0,345.0" fill="black"/>
+<polyline points="240,550 240,430" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="240,430 245.0,442.0 235.0,442.0" fill="black"/>
+<polyline points="580,550 580,430" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="580,430 585.0,442.0 575.0,442.0" fill="black"/>
+<polyline points="920,550 920,430" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="920,430 925.0,442.0 915.0,442.0" fill="black"/>
+<polyline points="1260,550 1260,430" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1260,430 1265.0,442.0 1255.0,442.0" fill="black"/>
+<rect x="130" y="300" width="220" height="130" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="240.0" y="346.25" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">Подготовить</text>
+<text x="240.0" y="373.75" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">и обогатить</text>
+<text x="240.0" y="401.25" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">данные</text>
+<rect x="470" y="300" width="220" height="130" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="580.0" y="346.25" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">Обучить</text>
+<text x="580.0" y="373.75" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">и оценить</text>
+<text x="580.0" y="401.25" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">модель</text>
+<rect x="810" y="300" width="220" height="130" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="920.0" y="346.25" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">Сохранить</text>
+<text x="920.0" y="373.75" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">и опубликовать</text>
+<text x="920.0" y="401.25" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">признаки</text>
+<rect x="1150" y="300" width="220" height="130" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="1260.0" y="360.0" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">Предоставить</text>
+<text x="1260.0" y="387.5" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">прогноз</text>
+<text x="320.0" y="419.5" font-family="Times New Roman" font-size="20" font-weight="normal" text-anchor="middle" fill="black">A1</text>
+<text x="660.0" y="419.5" font-family="Times New Roman" font-size="20" font-weight="normal" text-anchor="middle" fill="black">A2</text>
+<text x="1000.0" y="419.5" font-family="Times New Roman" font-size="20" font-weight="normal" text-anchor="middle" fill="black">A3</text>
+<text x="1340.0" y="419.5" font-family="Times New Roman" font-size="20" font-weight="normal" text-anchor="middle" fill="black">A4</text>
+<text x="340.0" y="30.549999999999997" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">C1. Схема, диапазоны, one-hot</text>
+<text x="1055.0" y="30.549999999999997" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">C2. Train/test, CV, версия, available_at</text>
+<text x="67.5" y="273.3" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">I1. Данные</text>
+<text x="67.5" y="296.4" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">и HTML UCI</text>
+<text x="410.0" y="334.84999999999997" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">выборки</text>
+<text x="502.5" y="465.2" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">58 признаков</text>
+<text x="1100.0" y="243.20000000000002" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">модель</text>
+<text x="1362.5" y="153.54999999999998" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">O2</text>
+<text x="1127.5" y="275.2" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">история</text>
+<text x="1090.0" y="329.84999999999997" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">признаки</text>
+<text x="295.0" y="655.5500000000001" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">I2. Запрос: признаки либо record_id</text>
+<text x="1360.0" y="280.2" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">O1</text>
+<text x="240.0" y="580.8" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">M1, M2. Python,</text>
+<text x="240.0" y="603.9" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">PostgreSQL</text>
+<text x="580.0" y="580.8" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">M1. Python,</text>
+<text x="580.0" y="603.9" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">scikit-learn</text>
+<text x="920.0" y="580.8" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">M1–M3. Python,</text>
+<text x="920.0" y="603.9" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">PostgreSQL, Redis, Kafka</text>
+<text x="1260.0" y="580.8" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">M4. FastAPI,</text>
+<text x="1260.0" y="603.9" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">Docker</text>
+<text x="390.0" y="720.5500000000001" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">A0. Декомпозиция функции A0 на A1–A4</text>
+</svg>

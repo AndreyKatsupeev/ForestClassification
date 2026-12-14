@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="680" viewBox="0 0 1400 680"><rect width="100%" height="100%" fill="white"/>
+<polyline points="170,120 280,120" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="280,120 268.0,125.0 268.0,115.0" fill="black"/>
+<polyline points="480,120 630,120" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="630,120 618.0,125.0 618.0,115.0" fill="black"/>
+<polyline points="860,120 1020,120" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1020,120 1008.0,125.0 1008.0,115.0" fill="black"/>
+<polyline points="1190,120 1280,120" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1280,120 1268.0,125.0 1268.0,115.0" fill="black"/>
+<polyline points="745,170 745,280" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="745,280 740.0,268.0 750.0,268.0" fill="black"/>
+<polyline points="630,330 500,330" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="500,330 512.0,325.0 512.0,335.0" fill="black"/>
+<polyline points="270,330 170,330" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="170,330 182.0,325.0 182.0,335.0" fill="black"/>
+<polyline points="95,380 95,510" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="95,510 90.0,498.0 100.0,498.0" fill="black"/>
+<polyline points="170,560 270,560" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="270,560 258.0,565.0 258.0,555.0" fill="black"/>
+<polyline points="320,510 320,380" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="320,380 325.0,392.0 315.0,392.0" fill="black"/>
+<polyline points="455,380 455,510" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="455,510 450.0,498.0 460.0,498.0" fill="black"/>
+<polyline points="500,560 650,560" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="650,560 638.0,565.0 638.0,555.0" fill="black"/>
+<polyline points="880,560 1020,560" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1020,560 1008.0,565.0 1008.0,555.0" fill="black"/>
+<polyline points="1330,170 1330,225 1110,225 1110,510" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1110,510 1105.0,498.0 1115.0,498.0" fill="black"/>
+<polyline points="1230,395 1215,395 1215,535 1200,535" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1200,535 1212.0,530.0 1212.0,540.0" fill="black"/>
+<polyline points="1200,585 1320,585 1320,445" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1320,445 1325.0,457.0 1315.0,457.0" fill="black"/>
+<rect x="20" y="70" width="150" height="100" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="95.0" y="115.4" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">E1</text>
+<text x="95.0" y="140.7" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">UCI Covertype</text>
+<rect x="280" y="70" width="200" height="100" rx="10" fill="white" stroke="black" stroke-width="2"/>
+<text x="380.0" y="102.75" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">1.0</text>
+<text x="380.0" y="128.04999999999998" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">Подготовка</text>
+<text x="380.0" y="153.35" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">и обогащение</text>
+<polyline points="630,70 860,70" stroke="black" stroke-width="2" fill="none"/>
+<polyline points="630,170 860,170" stroke="black" stroke-width="2" fill="none"/>
+<polyline points="630,70 630,170" stroke="black" stroke-width="2" fill="none"/>
+<text x="745.0" y="103.49999999999999" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">D1. PostgreSQL</text>
+<text x="745.0" y="127.69999999999999" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">raw / cleaned / features</text>
+<text x="745.0" y="151.9" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">enrichment</text>
+<rect x="1020" y="70" width="170" height="100" rx="10" fill="white" stroke="black" stroke-width="2"/>
+<text x="1105.0" y="102.75" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">2.0</text>
+<text x="1105.0" y="128.04999999999998" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">Обучение</text>
+<text x="1105.0" y="153.35" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">и оценка</text>
+<polyline points="1280,70 1380,70" stroke="black" stroke-width="2" fill="none"/>
+<polyline points="1280,170 1380,170" stroke="black" stroke-width="2" fill="none"/>
+<polyline points="1280,70 1280,170" stroke="black" stroke-width="2" fill="none"/>
+<text x="1330.0" y="103.49999999999999" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">D2</text>
+<text x="1330.0" y="127.69999999999999" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">Модель</text>
+<text x="1330.0" y="151.9" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">и метрики</text>
+<rect x="630" y="280" width="230" height="100" rx="10" fill="white" stroke="black" stroke-width="2"/>
+<text x="745.0" y="325.20000000000005" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">3.0</text>
+<text x="745.0" y="351.6" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">SQL backfill</text>
+<polyline points="270,280 500,280" stroke="black" stroke-width="2" fill="none"/>
+<polyline points="270,380 500,380" stroke="black" stroke-width="2" fill="none"/>
+<polyline points="270,280 270,380" stroke="black" stroke-width="2" fill="none"/>
+<text x="385.0" y="325.20000000000005" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">D3. PostgreSQL</text>
+<text x="385.0" y="351.6" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">history + inbox</text>
+<rect x="20" y="280" width="150" height="100" rx="10" fill="white" stroke="black" stroke-width="2"/>
+<text x="95.0" y="325.4" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">4.0</text>
+<text x="95.0" y="350.7" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">Публикация</text>
+<polyline points="20,510 170,510" stroke="black" stroke-width="2" fill="none"/>
+<polyline points="20,610 170,610" stroke="black" stroke-width="2" fill="none"/>
+<polyline points="20,510 20,610" stroke="black" stroke-width="2" fill="none"/>
+<text x="95.0" y="555.2" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">D4. Kafka</text>
+<text x="95.0" y="581.6" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">3 partitions</text>
+<rect x="270" y="510" width="230" height="100" rx="10" fill="white" stroke="black" stroke-width="2"/>
+<text x="385.0" y="542.0" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">5.0</text>
+<text x="385.0" y="568.4" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">Обработка</text>
+<text x="385.0" y="594.8" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">событий</text>
+<polyline points="650,510 880,510" stroke="black" stroke-width="2" fill="none"/>
+<polyline points="650,610 880,610" stroke="black" stroke-width="2" fill="none"/>
+<polyline points="650,510 650,610" stroke="black" stroke-width="2" fill="none"/>
+<text x="765.0" y="555.2" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">D5. Redis</text>
+<text x="765.0" y="581.6" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">Online-признаки</text>
+<rect x="1020" y="510" width="180" height="100" rx="10" fill="white" stroke="black" stroke-width="2"/>
+<text x="1110.0" y="542.0" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">6.0</text>
+<text x="1110.0" y="568.4" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">Получение</text>
+<text x="1110.0" y="594.8" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">прогноза</text>
+<rect x="1230" y="345" width="150" height="100" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="1305.0" y="390.20000000000005" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">E2</text>
+<text x="1305.0" y="416.6" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">Аналитик</text>
+<text x="225.0" y="85.80000000000001" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">данные,</text>
+<text x="225.0" y="108.9" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">HTML</text>
+<text x="555.0" y="85.80000000000001" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">очищенные</text>
+<text x="555.0" y="108.9" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">данные</text>
+<text x="940.0" y="105.35000000000001" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">train / test</text>
+<text x="1235.0" y="103.8" font-family="Times New Roman" font-size="18" font-weight="normal" text-anchor="middle" fill="black">артефакты</text>
+<text x="842.5" y="236.04999999999998" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">58 признаков</text>
+<text x="565.0" y="314.84999999999997" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">снимок</text>
+<text x="221.0" y="314.5" font-family="Times New Roman" font-size="20" font-weight="normal" text-anchor="middle" fill="black">признаки</text>
+<text x="165.0" y="450.2" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">события</text>
+<text x="220.0" y="546.5" font-family="Times New Roman" font-size="20" font-weight="normal" text-anchor="middle" fill="black">события</text>
+<text x="255.0" y="450.79999999999995" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">история,</text>
+<text x="255.0" y="473.9" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">inbox</text>
+<text x="550.0" y="450.79999999999995" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">последняя</text>
+<text x="550.0" y="473.9" font-family="Times New Roman" font-size="21" font-weight="normal" text-anchor="middle" fill="black">версия</text>
+<text x="577.5" y="525.6" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">online-</text>
+<text x="577.5" y="549.8" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">признаки</text>
+<text x="950.0" y="544.5" font-family="Times New Roman" font-size="20" font-weight="normal" text-anchor="middle" fill="black">54 признака</text>
+<text x="1172.5" y="305.55" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">модель</text>
+<text x="1160.0" y="427.2" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">запрос</text>
+<text x="1257.5" y="620.1999999999999" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">прогноз</text>
+<text x="700.0" y="664.6999999999999" font-family="Times New Roman" font-size="22" font-weight="normal" text-anchor="middle" fill="black">DFD уровня 1. Процессы 1.0–6.0, хранилища D1–D5, внешние сущности E1–E2</text>
+</svg>

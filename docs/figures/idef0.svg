@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="680" viewBox="0 0 1400 680"><rect width="100%" height="100%" fill="white"/>
+<polyline points="550,115 550,235" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="550,235 545.0,223.0 555.0,223.0" fill="black"/>
+<polyline points="845,115 845,235" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="845,235 840.0,223.0 850.0,223.0" fill="black"/>
+<polyline points="355,278 430,278" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="430,278 418.0,283.0 418.0,273.0" fill="black"/>
+<polyline points="355,385 430,385" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="430,385 418.0,390.0 418.0,380.0" fill="black"/>
+<polyline points="970,278 1045,278" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1045,278 1033.0,283.0 1033.0,273.0" fill="black"/>
+<polyline points="970,385 1045,385" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="1045,385 1033.0,390.0 1033.0,380.0" fill="black"/>
+<polyline points="340,535 340,495 460,495 460,425" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="460,425 465.0,437.0 455.0,437.0" fill="black"/>
+<polyline points="580,535 580,495 620,495 620,425" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="620,425 625.0,437.0 615.0,437.0" fill="black"/>
+<polyline points="820,535 820,495 780,495 780,425" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="780,425 785.0,437.0 775.0,437.0" fill="black"/>
+<polyline points="1060,535 1060,495 940,495 940,425" stroke="black" stroke-width="2" fill="none"/>
+<polygon points="940,425 945.0,437.0 935.0,437.0" fill="black"/>
+<rect x="430" y="235" width="540" height="190" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="700.0" y="306.0" font-family="Times New Roman" font-size="32" font-weight="normal" text-anchor="middle" fill="black">Классифицировать</text>
+<text x="700.0" y="341.2" font-family="Times New Roman" font-size="32" font-weight="normal" text-anchor="middle" fill="black">лесной покров</text>
+<text x="700.0" y="376.40000000000003" font-family="Times New Roman" font-size="32" font-weight="normal" text-anchor="middle" fill="black">и предоставить прогноз</text>
+<text x="925.0" y="405.40000000000003" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">A0</text>
+<text x="545.0" y="67.5" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">C1. Схема данных,</text>
+<text x="545.0" y="95.0" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">диапазоны и one-hot группы</text>
+<text x="955.0" y="67.5" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">C2. Train/test, CV,</text>
+<text x="955.0" y="95.0" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">версия признаков и available_at</text>
+<text x="187.5" y="272.5" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">I1. Данные Covertype</text>
+<text x="187.5" y="300.0" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">и HTML-описание UCI</text>
+<text x="187.5" y="382.5" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">I2. Запрос: 54 признака</text>
+<text x="187.5" y="410.0" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">либо record_id</text>
+<text x="1212.5" y="272.5" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">O1. Класс лесного покрова</text>
+<text x="1212.5" y="300.0" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">и вероятности классов</text>
+<text x="1212.5" y="382.5" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">O2. Модель, метрики</text>
+<text x="1212.5" y="410.0" font-family="Times New Roman" font-size="25" font-weight="normal" text-anchor="middle" fill="black">и история признаков</text>
+<text x="340.0" y="582.7" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">M1. Python,</text>
+<text x="340.0" y="609.1" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">scikit-learn</text>
+<text x="580.0" y="582.7" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">M2. PostgreSQL,</text>
+<text x="580.0" y="609.1" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">Redis</text>
+<text x="820.0" y="595.9" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">M3. Kafka</text>
+<text x="1060.0" y="582.7" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">M4. FastAPI,</text>
+<text x="1060.0" y="609.1" font-family="Times New Roman" font-size="24" font-weight="normal" text-anchor="middle" fill="black">Docker</text>
+<text x="295.0" y="655.5500000000001" font-family="Times New Roman" font-size="23" font-weight="normal" text-anchor="middle" fill="black">A-0. Контекстная диаграмма</text>
+</svg>
